@@ -23,15 +23,14 @@ Most of my projects are built through **AI-assisted development**. I use AI tool
 | Project | What it explores |
 | --- | --- |
 | **[ETHOS](https://github.com/Anas300113/Ethos)** | **Evidence-first news intelligence.** Organises reporting around individual claims and checks them against primary evidence, with a deterministic verification gate before publication. |
-| **QWork** · *Private project* | **AI-assisted operations for UK distributors.** An agent-based order-to-cash concept covering quotes, orders, fulfilment, invoices and payments, with human approval controls and an audit trail. |
-| **Traffy** · *Private project* | **Traffic-management workspace for UK local councils.** A dashboard concept with authenticated access, built around local-authority traffic workflows. |
+| **QWork** ·  | **AI-assisted operations for UK distributors.** An agent-based order-to-cash concept covering quotes, orders, fulfilment, invoices and payments, with human approval controls and an audit trail. |
+| **Traffy** ·  | **Traffic-management workspace for UK local councils.** A dashboard concept with authenticated access, built around local-authority traffic workflows. |
 | **[PreF1](https://github.com/Anas300113/PreF1)** | **Formula 1 forecasting and simulation.** Explores race prediction through a modular machine-learning pipeline, race-strategy modelling and Monte Carlo simulation. |
 
 ### Areas I’m exploring
 
 - **AI & agentic systems** — useful agents, human-in-the-loop workflows and responsible automation.
-- **Software development** — TypeScript, React, Next.js, Python and backend systems.
-- **Data & modelling** — PostgreSQL, data pipelines, predictive modelling and simulation.
+- **Software development** — TypeScript, React, Next.js, Python and backend systems using AI tools such as Claude, Codex and CLine.
 - **Product & entrepreneurship** — identifying problems, prototyping solutions and improving them through iteration.
 
 ### A principle I try to follow

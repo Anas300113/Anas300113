@@ -30,12 +30,9 @@ Most of my projects are built through **AI-assisted development**. I use AI tool
 ### Areas I’m exploring
 
 - **AI & agentic systems** — useful agents, human-in-the-loop workflows and responsible automation.
-- **Software development** — TypeScript, React, Next.js, Python and backend systems using AI tools such as Claude, Codex and CLine.
+- **Software development** — TypeScript, React, Next.js, Python and backend systems using AI tools such as Claude, Codex and Cline.
 - **Product & entrepreneurship** — identifying problems, prototyping solutions and improving them through iteration.
 
-### A principle I try to follow
-
-> Build quickly, verify carefully, and be honest about what works.
 
 ---
 
